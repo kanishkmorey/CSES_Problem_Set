@@ -1,18 +1,19 @@
 #include <bits/stdc++.h>
+using ll = long long;
 
 int main()
 {
-	long long int n = 0;
+	ll n = 0;
 	std::cin >> n;
-	std::vector<int> nums(n);
+	std::vector<long long int> nums(n);
 
-	for (int i = 0; i < n - 1; i++) {
+	for (ll i = 0; i < n - 1; i++) {
 		std::cin >> nums[i];
 	}
 	
-	long long int sum = std::accumulate(nums.begin(), nums.end(), 0);
-
-	std::cout << (n * (n + 1) / 2) - sum << "\n";
+	ll sum = std::accumulate(nums.begin(), nums.end(), 0LL);
+	ll total = (n * (n + 1) / 2); 
+	std::cout << total - sum << "\n";
 
 	return 0;
 }
